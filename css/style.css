@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Color palette */
+:root {
+    --color-background: #0F172A;
+    --color-panel: #1E293B;
+    --color-secondary: #334155;
+    --color-primary: #38BDF8;
+    --color-success: #22C55E;
+    --color-warning: #F59E0B;
+    --color-text: #F8FAFC;
+    --color-text-secondary: #94A3B8;
+    --color-border: #334155;
+}
+
+body {
+    font-family: "inter", sans-serif;
+    color: var(--color-text);
+}
+
+.dashboard {
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+
+}
+
+.navbar {
+    display: none
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.avatar {
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 5px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-primary);
+    border-radius: 20px;
+
+}
+
+.header {
+    border: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: var(--color-secondary);
+}
+
+.title {
+    font-size: 15px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.main {
+    padding: 0 16px;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-panel);
+    margin-top: 16px;
+    border-radius: 12px;
+}
+
+.card p {
+    font-size: 1.1em;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+h2 {
+    color: var(--color-text-secondary);
+}
+
+.progress_panel {
+    margin-top: 16px;
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-panel);
+    border-radius: 12px;
+}
+
+progress {
+    width: 100%;
+    accent-color: var(--color-primary);
+}
+
+.table {
+    margin-top: 15px;
+}
+
+.lesson {
+    margin-top: 16px;
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-panel);
+    border-radius: 12px;
+}
+
+.list {
+    margin-top: 15px;
+}
+
+.activity {
+    margin-top: 16px;
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-panel);
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.second_table {
+    margin-top: 15px;
+}
+
+.table,
+.second_table {
+    width: 100%;
+    border-spacing: 8px;
+}
+
+.footer {
+    padding: 15px;
+    background-color: var(--color-secondary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo_footer {
+    font-size: 1em;
+}
+
+.technology {
+    font-size: 0.9em;
+}
