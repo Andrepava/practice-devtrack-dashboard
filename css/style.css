@@ -148,3 +148,47 @@ progress {
 .technology {
     font-size: 0.9em;
 }
+
+@media screen and (min-width:768px) {
+    .navbar {
+        display: inline;
+    }
+
+    .nav-list li:nth-child(3) {
+        display: none;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: row;
+        gap: 6em;
+        list-style: none;
+    }
+
+    li {
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+
+    a {
+        text-decoration: none;
+        color: var(--color-text);
+    }
+
+    .title {
+        font-size: 22px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .container_cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        column-gap: 1em;
+    }
+
+    .card:nth-child(3) {
+        grid-column: 1/3;
+    }
+}
